@@ -9,9 +9,9 @@ function convertToRoman(num) {
       6:['L', 50], 
 	  7:['XL',40],
       8:['X', 10], 
-	  9:['IX',9] 	
+	  9:['IX',9], 	
       10:['V', 5],
-	  11:['IV',4]		
+	  11:['IV',4],		
       12:['I', 1]
     };
 
@@ -19,14 +19,15 @@ function convertToRoman(num) {
 	let result ="";
 
 	for(let i=0;i<number.length;i++){
-		 let digit=num/number[i];
+		 let x=obj[number[i]];
+		 let digit=Math.floor(num/x[1])
 
 		 while(digit>0){
-			  result +=obj.number[i][0];
+			  result +=x[0];
 			 digit--;
 		 }
 
-		 num=num%number[i];
+		 num=num%x[1];
 	}
 
 	console.log(result);
