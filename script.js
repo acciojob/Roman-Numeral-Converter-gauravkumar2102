@@ -18,7 +18,7 @@ function convertToRoman(num) {
 	
 	let result ="";
 
-	for(let i=1;i<=12;i++){
+	for(let i=0;i<=12;i++){
 		 let x=obj[i];
 		 let digit=Math.floor(num/x[1])
 
