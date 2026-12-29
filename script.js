@@ -15,11 +15,11 @@ function convertToRoman(num) {
       12:['I', 1]
     };
 
-	let number=[1,2,3,4,5,6,7,8,9,10,11,12];
+	
 	let result ="";
 
-	for(let i=0;i<number.length;i++){
-		 let x=obj[number[i]];
+	for(let i=1;i<=12;i++){
+		 let x=obj[i];
 		 let digit=Math.floor(num/x[1])
 
 		 while(digit>0){
